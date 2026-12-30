@@ -1,0 +1,33 @@
+{
+  "peraturan": [
+    {"_key": "uu-25-1997", "jenis": "UU", "nomor": "25", "tahun": "1997",
+     "judul": "Undang-Undang Nomor 25 Tahun 1997 tentang Ketenagakerjaan",
+     "topik": ["ketenagakerjaan"], "status": "dicabut", "url_sumber": "https://peraturan.go.id/uu-25-1997"},
+    {"_key": "uu-13-2003", "jenis": "UU", "nomor": "13", "tahun": "2003",
+     "judul": "Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan",
+     "topik": ["ketenagakerjaan", "tenaga kerja"], "status": "diubah", "url_sumber": "https://peraturan.go.id/uu-13-2003"},
+    {"_key": "uu-11-2020", "jenis": "UU", "nomor": "11", "tahun": "2020",
+     "judul": "Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja",
+     "topik": ["cipta kerja", "investasi"], "status": "diubah", "url_sumber": "https://peraturan.go.id/uu-11-2020"},
+    {"_key": "uu-6-2023", "jenis": "UU", "nomor": "6", "tahun": "2023",
+     "judul": "Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja",
+     "topik": ["cipta kerja"], "status": "berlaku", "url_sumber": "https://peraturan.go.id/uu-6-2023"},
+    {"_key": "pp-35-2021", "jenis": "PP", "nomor": "35", "tahun": "2021",
+     "judul": "Peraturan Pemerintah Nomor 35 Tahun 2021 tentang Perjanjian Kerja Waktu Tertentu",
+     "topik": ["tenaga kerja", "pkwt"], "status": "berlaku", "url_sumber": "https://peraturan.go.id/pp-35-2021"}
+  ],
+  "dasar_hukum": [
+    {"from": "pp-35-2021", "to": "uu-13-2003"},
+    {"from": "uu-11-2020", "to": "uu-13-2003"},
+    {"from": "uu-6-2023", "to": "uu-11-2020"}
+  ],
+  "dicabut_oleh": [{"from": "uu-25-1997", "to": "uu-13-2003"}],
+  "diubah_oleh": [
+    {"from": "uu-13-2003", "to": "uu-11-2020"},
+    {"from": "uu-11-2020", "to": "uu-6-2023"}
+  ],
+  "dampak": [
+    {"from": "uu-13-2003", "to": "uu-11-2020"},
+    {"from": "uu-11-2020", "to": "uu-6-2023"}
+  ]
+}

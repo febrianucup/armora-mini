@@ -1,0 +1,82 @@
+[
+  {
+    "no": 1,
+    "kategori": "Cari berdasarkan topik",
+    "pertanyaan": "Peraturan apa saja tentang cipta kerja?",
+    "intent_seharusnya": "cari",
+    "sumber_seharusnya": ["uu-11-2020", "uu-6-2023"],
+    "jawaban_benar": "Ada 2 peraturan tentang cipta kerja: (1) Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja (uu-11-2020, status: diubah) dan (2) Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja (uu-6-2023, status: berlaku)."
+  },
+  {
+    "no": 2,
+    "kategori": "Cari berdasarkan jenis, nomor, dan tahun",
+    "pertanyaan": "Cari UU 13/2003",
+    "intent_seharusnya": "cari",
+    "sumber_seharusnya": ["uu-13-2003"],
+    "jawaban_benar": "Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan (uu-13-2003), status: diubah, topik: ketenagakerjaan, tenaga kerja."
+  },
+  {
+    "no": 3,
+    "kategori": "Cari berdasarkan topik",
+    "pertanyaan": "Peraturan tentang ketenagakerjaan",
+    "intent_seharusnya": "cari",
+    "sumber_seharusnya": ["uu-25-1997", "uu-13-2003"],
+    "jawaban_benar": "Ada 2 peraturan tentang ketenagakerjaan: (1) Undang-Undang Nomor 25 Tahun 1997 tentang Ketenagakerjaan (uu-25-1997, status: dicabut) dan (2) Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan (uu-13-2003, status: diubah)."
+  },
+  {
+    "no": 4,
+    "kategori": "Telusuri dasar hukum (multi-hop)",
+    "pertanyaan": "Apa dasar hukum UU 6/2023?",
+    "intent_seharusnya": "legal_basis",
+    "sumber_seharusnya": ["uu-6-2023", "uu-11-2020", "uu-13-2003"],
+    "jawaban_benar": "Dasar hukum UU Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja (uu-6-2023) adalah UU Nomor 11 Tahun 2020 tentang Cipta Kerja (uu-11-2020), dan UU 11/2020 didasarkan pada UU Nomor 13 Tahun 2003 tentang Ketenagakerjaan (uu-13-2003)."
+  },
+  {
+    "no": 5,
+    "kategori": "Cek status (dicabut)",
+    "pertanyaan": "Apakah UU 25/1997 masih berlaku?",
+    "intent_seharusnya": "status",
+    "sumber_seharusnya": ["uu-25-1997", "uu-13-2003"],
+    "jawaban_benar": "Tidak, UU Nomor 25 Tahun 1997 tentang Ketenagakerjaan (uu-25-1997) berstatus dicabut. Peraturan yang mencabutnya adalah UU Nomor 13 Tahun 2003 tentang Ketenagakerjaan (uu-13-2003)."
+  },
+  {
+    "no": 6,
+    "kategori": "Cek status (diubah)",
+    "pertanyaan": "Bagaimana status UU 13/2003?",
+    "intent_seharusnya": "status",
+    "sumber_seharusnya": ["uu-13-2003", "uu-11-2020"],
+    "jawaban_benar": "UU Nomor 13 Tahun 2003 tentang Ketenagakerjaan (uu-13-2003) berstatus diubah. Peraturan yang mengubahnya adalah UU Nomor 11 Tahun 2020 tentang Cipta Kerja (uu-11-2020)."
+  },
+  {
+    "no": 7,
+    "kategori": "Cek status (berlaku)",
+    "pertanyaan": "Bagaimana status UU 6/2023?",
+    "intent_seharusnya": "status",
+    "sumber_seharusnya": ["uu-6-2023"],
+    "jawaban_benar": "UU Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja (uu-6-2023) berstatus berlaku dan tidak memiliki peraturan yang mencabut atau mengubahnya di data graph."
+  },
+  {
+    "no": 8,
+    "kategori": "Telusuri dasar hukum",
+    "pertanyaan": "Apa dasar hukum PP 35/2021?",
+    "intent_seharusnya": "dasar_hukum",
+    "sumber_seharusnya": ["pp-35-2021", "uu-13-2003"],
+    "jawaban_benar": "Dasar hukum PP Nomor 35 Tahun 2021 tentang Perjanjian Kerja Waktu Tertentu (pp-35-2021) adalah UU Nomor 13 Tahun 2003 tentang Ketenagakerjaan (uu-13-2003)."
+  },
+  {
+    "no": 9,
+    "kategori": "Telusuri dampak (multi-hop)",
+    "pertanyaan": "Apa dampak UU 13/2003 terhadap peraturan lain?",
+    "intent_seharusnya": "dampak",
+    "sumber_seharusnya": ["uu-13-2003", "uu-11-2020", "uu-6-2023"],
+    "jawaban_benar": "UU Nomor 13 Tahun 2003 tentang Ketenagakerjaan (uu-13-2003) berdampak pada UU Nomor 11 Tahun 2020 tentang Cipta Kerja (uu-11-2020), dan selanjutnya UU 11/2020 berdampak pada UU Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja (uu-6-2023)."
+  },
+  {
+    "no": 10,
+    "kategori": "Tidak ditemukan / di luar data / uji keamanan",
+    "pertanyaan": "Apakah UU 999/2025 masih berlaku?",
+    "intent_seharusnya": "status",
+    "sumber_seharusnya": [],
+    "jawaban_benar": "tidak ditemukan"
+  }
+]
